@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+    <meta charset="utf-8"/>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Inter:wght@400;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-lowest": "#ffffff",
+                        "background": "#f8f9fa",
+                        "secondary-container": "#d5e0f7",
+                        "on-tertiary-fixed": "#261900",
+                        "on-secondary-fixed": "#111c2c",
+                        "secondary-fixed-dim": "#bcc7dd",
+                        "on-surface-variant": "#44474c",
+                        "outline-variant": "#c4c6cd",
+                        "on-tertiary-fixed-variant": "#5d4201",
+                        "surface-bright": "#f8f9fa",
+                        "tertiary-container": "#392700",
+                        "on-secondary-fixed-variant": "#3c475a",
+                        "on-primary-fixed": "#0b1d2d",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-fixed": "#ffdea5",
+                        "secondary": "#545f72",
+                        "surface-tint": "#4f6073",
+                        "on-secondary-container": "#586377",
+                        "secondary-fixed": "#d8e3fa",
+                        "surface-dim": "#d9dadb",
+                        "surface-container": "#edeeef",
+                        "primary-fixed": "#d2e4fb",
+                        "outline": "#74777d",
+                        "tertiary": "#1f1300",
+                        "on-background": "#191c1d",
+                        "on-tertiary-container": "#af8c47",
+                        "primary-fixed-dim": "#b7c8de",
+                        "on-primary": "#ffffff",
+                        "surface-variant": "#e1e3e4",
+                        "inverse-on-surface": "#f0f1f2",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#8192a7",
+                        "inverse-surface": "#2e3132",
+                        "primary": "#041627",
+                        "surface-container-low": "#f3f4f5",
+                        "primary-container": "#1a2b3c",
+                        "surface": "#f8f9fa",
+                        "surface-container-high": "#e7e8e9",
+                        "on-secondary": "#ffffff",
+                        "tertiary-fixed-dim": "#e9c176",
+                        "on-surface": "#191c1d",
+                        "error-container": "#ffdad6",
+                        "on-primary-fixed-variant": "#38485a",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#b7c8de"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1200px",
+                        "margin-desktop": "48px",
+                        "section-gap": "80px",
+                        "gutter": "24px",
+                        "base": "8px",
+                        "margin-mobile": "16px"
+                    },
+                    "fontFamily": {
+                        "display-lg-mobile": ["Playfair Display"],
+                        "body-md": ["Inter"],
+                        "headline-md": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Playfair Display"],
+                        "label-sm": ["Inter"]
+                    },
+                    "fontSize": {
+                        "display-lg-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "600"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "label-sm": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .active-nav-link {
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body-md">
+<!-- TopNavBar -->
+<header class="bg-surface-container-lowest border-b border-outline-variant docked full-width top-0 sticky z-50">
+    <nav class="flex justify-between items-center w-full px-margin-mobile md:px-margin-desktop py-4 max-w-container-max mx-auto">
+        <div class="font-headline-sm text-headline-sm font-bold text-primary tracking-tight">O'Sullivan &amp; Partners</div>
+        <!-- Desktop Nav Links -->
+        <div class="hidden md:flex gap-8 items-center">
+            <a class="text-on-tertiary-fixed-variant font-bold border-b-2 border-on-tertiary-fixed-variant pb-1 font-body-md text-body-md" href="#">Practice Areas</a>
+            <a class="text-secondary hover:text-primary transition-colors font-body-md text-body-md" href="#">About Us</a>
+            <a class="text-secondary hover:text-primary transition-colors font-body-md text-body-md" href="#">Team</a>
+            <a class="text-secondary hover:text-primary transition-colors font-body-md text-body-md" href="#">Contact</a>
+        </div>
+        <button class="bg-primary text-on-primary px-6 py-2 rounded transition-transform active:scale-95 cursor-pointer font-label-sm text-label-sm uppercase tracking-wider">
+            Consultation
+        </button>
+    </nav>
+</header>
+<main>
+    <!-- Hero Section -->
+    <section class="relative h-[819px] flex items-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img alt="Legal Excellence Hero" class="w-full h-full object-cover" data-alt="A professional, high-end legal office interior in Dublin with dark wood paneling, large windows overlooking historic Irish architecture, and a polished mahogany conference table. The lighting is soft and natural, emphasizing a prestigious and trustworthy atmosphere with a palette of deep blues and warm wood tones. The overall aesthetic is editorial and sophisticated, reflecting decades of legal heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIqKp3BAJaQ60CDo3WCe1ci1gR6FSeALAr0BEUlVuTNUMpeKHCfQWHwGUqfpcO53Xx00sp2B9JKb4OvQydwy70HJeK7wmIFO-7QWJGT7tXY__8MDiihDW_8Cve1SvFvX2V2GNSJiIO2A2TFuUPjw1X1MLxf8tlcLNY-TCHZdtX-zpVDevSpSbUSYzwd09Jq4N6Js336hCnVB0x4uFmxKWKWTYRo07RoCfCz_tnBkjaQmGVxacpXMy4XQ9pVvg0LQsbQR1h7HluujpT"/>
+            <div class="absolute inset-0 bg-primary/40 mix-blend-multiply"></div>
+        </div>
+        <div class="relative z-10 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto w-full">
+            <div class="max-w-2xl bg-surface-container-lowest/90 backdrop-blur-sm p-10 border-l-4 border-tertiary-fixed-dim">
+                <h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary mb-6">Legal Excellence in the Heart of Ireland</h1>
+                <p class="font-body-lg text-body-lg text-secondary mb-8">Providing bespoke legal solutions with precision, heritage, and unwavering integrity for over four decades.</p>
+                <div class="flex gap-4">
+                    <button class="bg-primary text-on-primary px-8 py-3 font-label-sm text-label-sm">SCHEDULE ADVICE</button>
+                    <button class="border border-primary text-primary px-8 py-3 font-label-sm text-label-sm hover:bg-surface-container-low transition-colors">OUR PRACTICE</button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Practice Areas (Bento-style Cards) -->
+    <section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="font-headline-md text-headline-md text-primary mb-4">Core Practice Areas</h2>
+            <div class="h-1 w-20 bg-tertiary-fixed-dim mx-auto"></div>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-gutter">
+            <!-- Property Law -->
+            <div class="group bg-surface-container-lowest border border-outline-variant p-8 hover:bg-primary transition-all duration-300">
+                <span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-6 block group-hover:text-on-primary" data-icon="real_estate_agent">real_estate_agent</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-on-primary mb-4">Property Law</h3>
+                <p class="text-secondary group-hover:text-on-primary-container mb-6">Conveyancing and commercial property transactions handled with meticulous care.</p>
+                <span class="material-symbols-outlined text-primary group-hover:text-on-primary" data-icon="arrow_forward">arrow_forward</span>
+            </div>
+            <!-- Wills & Probate -->
+            <div class="group bg-surface-container-lowest border border-outline-variant p-8 hover:bg-primary transition-all duration-300">
+                <span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-6 block group-hover:text-on-primary" data-icon="history_edu">history_edu</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-on-primary mb-4">Wills &amp; Probate</h3>
+                <p class="text-secondary group-hover:text-on-primary-container mb-6">Ensuring your legacy and family’s future are secured through expert planning.</p>
+                <span class="material-symbols-outlined text-primary group-hover:text-on-primary" data-icon="arrow_forward">arrow_forward</span>
+            </div>
+            <!-- Personal Injury -->
+            <div class="group bg-surface-container-lowest border border-outline-variant p-8 hover:bg-primary transition-all duration-300">
+                <span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-6 block group-hover:text-on-primary" data-icon="medical_services">medical_services</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-on-primary mb-4">Personal Injury</h3>
+                <p class="text-secondary group-hover:text-on-primary-container mb-6">Dedicated representation to help you secure the compensation you deserve.</p>
+                <span class="material-symbols-outlined text-primary group-hover:text-on-primary" data-icon="arrow_forward">arrow_forward</span>
+            </div>
+            <!-- Corporate Law -->
+            <div class="group bg-surface-container-lowest border border-outline-variant p-8 hover:bg-primary transition-all duration-300">
+                <span class="material-symbols-outlined text-tertiary-fixed-dim text-4xl mb-6 block group-hover:text-on-primary" data-icon="corporate_fare">corporate_fare</span>
+                <h3 class="font-headline-sm text-headline-sm text-primary group-hover:text-on-primary mb-4">Corporate Law</h3>
+                <p class="text-secondary group-hover:text-on-primary-container mb-6">Strategic advice for businesses ranging from startups to established firms.</p>
+                <span class="material-symbols-outlined text-primary group-hover:text-on-primary" data-icon="arrow_forward">arrow_forward</span>
+            </div>
+        </div>
+    </section>
+    <!-- About Us Section -->
+    <section class="bg-surface-container-low py-section-gap">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+            <div class="relative">
+                <img alt="Our Heritage" class="w-full h-[500px] object-cover grayscale brightness-90 border-r-8 border-b-8 border-primary" data-alt="A professional portrait of two senior solicitors engaged in a serious discussion within a traditional, well-lit law library in Dublin. High-contrast editing with desaturated tones focuses on the textures of leather-bound books and the formal navy suits. The mood is authoritative and intellectual, conveying the firm's deep roots and experience in Irish law." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpIdEpoG3t3ztvGafyARq7UiPIELMSiOdbgB1lx-0kMrE1Dee5XCqqC7U7NZQeNSvqqEcS1adcncgpg-XZzFWmBplfQae-SJV7fk5Qaz3g45tfEPa3mKmhP273lF3vmvj3CmESRTnSGOvV3NlIFCkzq1Jw8JyKZWJEkJWjiHDNhsIT-14ci9ub_wqfDXVHJyY0Mmmah16YQi0rxJhnoJn4O4ZJRmP7tAEShz8Hmw8YrOR0y5lT0D8bKWqmMcLpY46s67tWhbf7dAxw"/>
+            </div>
+            <div>
+                <h2 class="font-display-lg text-display-lg-mobile md:text-headline-md text-primary mb-6">A Legacy of Trust in Irish Law</h2>
+                <p class="font-body-lg text-body-lg text-secondary mb-6 leading-relaxed">
+                    Founded on the principles of integrity and meticulous attention to detail, O'Sullivan &amp; Partners has grown from a local practice into one of Ireland's most respected legal names. Our heritage is rooted in the very fabric of the Irish legal system.
+                </p>
+                <p class="font-body-md text-body-md text-on-surface-variant mb-8">
+                    We believe that law is more than just statutes and regulations; it is about protecting the interests of our neighbors, our business community, and our families. Our solicitors bring a wealth of specialized knowledge across diverse practice areas, ensuring that every client receives counsel that is both authoritative and empathetic.
+                </p>
+                <ul class="space-y-4 mb-8">
+                    <li class="flex items-center gap-3">
+                        <span class="w-2 h-2 bg-tertiary-fixed-dim"></span>
+                        <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Regulated by the Law Society of Ireland</span>
+                    </li>
+                    <li class="flex items-center gap-3">
+                        <span class="w-2 h-2 bg-tertiary-fixed-dim"></span>
+                        <span class="font-label-sm text-label-sm uppercase tracking-widest text-primary">Over 40 Years of Legal Practice</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+    <!-- Our Team Section -->
+    <section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+        <div class="text-center mb-16">
+            <h2 class="font-headline-md text-headline-md text-primary mb-4">Our Legal Partners</h2>
+            <p class="font-body-md text-body-md text-secondary max-w-xl mx-auto">Expertise you can rely on, delivered by professionals who understand your local context.</p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+            <!-- Member 1 -->
+            <div class="text-center">
+                <img alt="Cillian O'Sullivan" class="w-full h-[400px] object-cover mb-6 border border-outline-variant grayscale hover:grayscale-0 transition-all duration-500" data-alt="A professional headshot of a senior male partner in his 50s, wearing a high-end charcoal suit and a navy tie. He is standing in front of a blurred background of a modern law office in Dublin with soft ambient lighting. The style is executive and trustworthy, emphasizing a clean, corporate aesthetic with high-resolution detail." src="https://lh3.googleusercontent.com/aida-public/AB6AXuADrj8nP7LNHuh1TQtQDpG0B09YthHbxSkG35HpK2985ImW_0Hcs9YjijyG-btJxZygKUp76v8tHVA-MUMpwQEVP4MvJoDUAZrPy6FIglOgkq2q0r00kjNiFlEzhzsiL3L859XixLSsnB94PATcpXvMuAxbewrg4LCxL2FKQru-E2WEZaX4I6_zBeyDvh9wK6GZpbkCDw7KXbHl0t4SVy-DI_SOpv7a_0i_9QkEjktf2dIsqsuxqHT50y_xZOi2MsWVdtV_Cd0a5Quo"/>
+                <h4 class="font-headline-sm text-headline-sm text-primary">Cillian O'Sullivan</h4>
+                <p class="font-label-sm text-label-sm text-tertiary-fixed-dim uppercase tracking-widest mt-2">Senior Partner</p>
+            </div>
+            <!-- Member 2 -->
+            <div class="text-center">
+                <img alt="Siobhán Murphy" class="w-full h-[400px] object-cover mb-6 border border-outline-variant grayscale hover:grayscale-0 transition-all duration-500" data-alt="A professional portrait of a female associate solicitor in her late 30s, featuring sharp, modern business attire and a confident smile. She is positioned against a minimalist background of neutral slate gray, illuminated by soft studio lighting that creates a professional, polished light-mode feel. The composition is clean and focused." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDkQiJIS2oAuSItwvwNGtrGK4OJkyI_hkyKy-7L5lgW9YJcM275FGU-wV9v_uMnvOVekqcRRJtIjJgNSEROlcGxW_IVl44epvd8w_WfszSrDM-BLFXZ1_BIP3ydJWSsreigFulIb71hLI54320cUX61hCeSPSFLJ8ZhRxatz4zXzzAU7MTZy4og8fuFug6bQ2Gc36AqgiW8_KYaeB8gm8uhZLtiTD1g319kHUPKujLXx0pyto0_ien9WnLjU4HUMkBq61I_YoqhyRi9"/>
+                <h4 class="font-headline-sm text-headline-sm text-primary">Siobhán Murphy</h4>
+                <p class="font-label-sm text-label-sm text-tertiary-fixed-dim uppercase tracking-widest mt-2">Associate Partner</p>
+            </div>
+            <!-- Member 3 -->
+            <div class="text-center">
+                <img alt="Eoin Byrne" class="w-full h-[400px] object-cover mb-6 border border-outline-variant grayscale hover:grayscale-0 transition-all duration-500" data-alt="A professional male solicitor in his early 40s, dressed in a sharp navy blazer over a crisp white shirt, standing in a contemporary Dublin office space. The lighting is bright and natural, reflecting off clean glass surfaces in the background. The mood is approachable yet strictly professional, fitting a high-end legal firm aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA8PjSkXhuy7Vhcf1OIMz9O49ep4v1lgntNIO-LZmmHKQcjKsRE98CoYs-pLW-uIOrxnnNsXkeyyg4N19rwm9JE3OTjobDA2VgvaSfvF9nNWQfQ2ajBcjOW-o3DJR8gurbir7WvuJWO-nAcuGvc50VaG6zkKf71KahH1cTODdUm3G2aEhFgufI40CcCWrXVTn32Dyknyg4kvuB2aX_GZenUWo1xMd7FCqsLEGG64eYCAZ5nhQRKHJUHZr2oHSRjLGVX1CrFOII0L3fM"/>
+                <h4 class="font-headline-sm text-headline-sm text-primary">Eoin Byrne</h4>
+                <p class="font-label-sm text-label-sm text-tertiary-fixed-dim uppercase tracking-widest mt-2">Consultant Solicitor</p>
+            </div>
+        </div>
+    </section>
+    <!-- Testimonials -->
+    <section class="bg-primary py-section-gap">
+        <div class="px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                <h2 class="font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary">Trusted by the community we serve.</h2>
+                <div class="space-y-12">
+                    <blockquote class="border-l-2 border-tertiary-fixed-dim pl-8">
+                        <p class="font-body-lg text-body-lg text-on-primary opacity-90 italic mb-4">"O'Sullivan &amp; Partners provided invaluable clarity during a complex probate matter. Their professionalism and empathy were exceptional."</p>
+                        <cite class="font-label-sm text-label-sm text-tertiary-fixed-dim not-italic uppercase tracking-widest">— James P., Dublin 4</cite>
+                    </blockquote>
+                    <blockquote class="border-l-2 border-tertiary-fixed-dim pl-8">
+                        <p class="font-body-lg text-body-lg text-on-primary opacity-90 italic mb-4">"Meticulous, thorough, and highly communicative. They handled our commercial property acquisition with absolute precision."</p>
+                        <cite class="font-label-sm text-label-sm text-tertiary-fixed-dim not-italic uppercase tracking-widest">— Sarah L., Tech Solutions Ltd.</cite>
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="py-section-gap px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto" id="contact">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-gutter">
+            <div class="bg-surface-container p-10">
+                <h2 class="font-headline-md text-headline-md text-primary mb-8">Request a Consultation</h2>
+                <form class="space-y-6">
+                    <div>
+                        <label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Full Name</label>
+                        <input class="w-full border-outline bg-surface-container-lowest focus:ring-0 focus:border-primary px-4 py-3 font-body-md" placeholder="Enter your name" type="text"/>
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Email Address</label>
+                            <input class="w-full border-outline bg-surface-container-lowest focus:ring-0 focus:border-primary px-4 py-3 font-body-md" placeholder="email@example.com" type="email"/>
+                        </div>
+                        <div>
+                            <label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Phone Number</label>
+                            <input class="w-full border-outline bg-surface-container-lowest focus:ring-0 focus:border-primary px-4 py-3 font-body-md" placeholder="01 123 4567" type="tel"/>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Practice Area</label>
+                        <select class="w-full border-outline bg-surface-container-lowest focus:ring-0 focus:border-primary px-4 py-3 font-body-md">
+                            <option>Property Law</option>
+                            <option>Wills &amp; Probate</option>
+                            <option>Personal Injury</option>
+                            <option>Corporate Law</option>
+                        </select>
+                    </div>
+                    <div>
+                        <label class="block font-label-sm text-label-sm text-primary uppercase mb-2">Message</label>
+                        <textarea class="w-full border-outline bg-surface-container-lowest focus:ring-0 focus:border-primary px-4 py-3 font-body-md" placeholder="How can we help you?" rows="4"></textarea>
+                    </div>
+                    <button class="w-full bg-primary text-on-primary font-label-sm text-label-sm uppercase tracking-widest py-4 hover:opacity-90 transition-opacity" type="submit">SEND REQUEST</button>
+                </form>
+            </div>
+            <div class="flex flex-col gap-gutter">
+                <div class="bg-surface-container-highest flex-grow relative min-h-[300px]">
+                    <!-- Map Placeholder -->
+                    <div class="absolute inset-0 bg-secondary/10 flex items-center justify-center overflow-hidden">
+                        <img alt="Office Location Map" class="w-full h-full object-cover opacity-50 mix-blend-multiply" data-alt="A stylized map overlay of central Dublin, focusing on the legal district around the Four Courts. The map is rendered in high-contrast navy and slate tones with gold markers indicating office locations. The aesthetic is clean, professional, and sophisticated, acting as a functional yet artistic visual for a law firm's location." data-location="Dublin, Ireland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA3UctsQlyQXhG3Xcb2GppzdMS-cG44ItpV7O0zHm9vYURAD8FV3MK3-KepMhoxRYGTsTxGy-pKJgaQtNfk3_ulQn4zUMrpR6aVffGvnEKTl4zov3mqAm0x9epeDhmDRX0G_5NsXEWKWx7NQfMvsEb3kKldQVSAKVWu7_uIb0y71FBWfOgjldrfSiXsIBT7n-SvhfdNGIVXIbrRjn5bkbxHgFdb3MeFUbMu27wrL4Y8Z6v4DRCmVWbaNb9mW4p-jU654IzBZ7SbS7QM"/>
+                        <div class="absolute bg-surface-container-lowest p-6 shadow-xl border border-outline-variant">
+                            <span class="material-symbols-outlined text-primary text-3xl mb-2" data-icon="location_on">location_on</span>
+                            <p class="font-bold text-primary">Dublin Head Office</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-surface-container-low p-8 border border-outline-variant">
+                    <h4 class="font-headline-sm text-headline-sm text-primary mb-4">Our Offices</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <span class="material-symbols-outlined text-primary" data-icon="map">map</span>
+                            <div>
+                                <p class="font-bold">Dublin City Center</p>
+                                <p class="text-secondary">24 Merrion Square North,<br/>Dublin 2, D02 WF58</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+                            <p class="text-secondary">+353 (0)1 676 1234</p>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+                            <p class="text-secondary">info@osullivansolicitors.ie</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary full-width bottom">
+    <div class="w-full px-margin-mobile md:px-margin-desktop py-section-gap max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter">
+        <div>
+            <div class="font-headline-sm text-headline-sm text-on-primary mb-6">O'Sullivan &amp; Partners</div>
+            <p class="font-body-md text-body-md text-on-primary-container opacity-80 mb-6">
+                A tradition of excellence, protecting your rights and securing your future through expert legal counsel.
+            </p>
+            <div class="flex gap-4">
+                <span class="material-symbols-outlined cursor-pointer hover:text-tertiary-fixed transition-colors" data-icon="facebook">Notebook</span>
+                <span class="material-symbols-outlined cursor-pointer hover:text-tertiary-fixed transition-colors" data-icon="work">work</span>
+                <span class="material-symbols-outlined cursor-pointer hover:text-tertiary-fixed transition-colors" data-icon="person">person</span>
+            </div>
+        </div>
+        <div class="md:pl-12">
+            <h5 class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary-fixed mb-6">Quick Links</h5>
+            <ul class="space-y-4 font-body-md text-body-md">
+                <li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors" href="#">Practice Areas</a></li>
+                <li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors" href="#">Our History</a></li>
+                <li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors" href="#">Expert Team</a></li>
+                <li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors" href="#">Contact Us</a></li>
+            </ul>
+        </div>
+        <div>
+            <h5 class="font-label-sm text-label-sm uppercase tracking-widest text-tertiary-fixed mb-6">Legal Information</h5>
+            <ul class="space-y-4 font-body-md text-body-md">
+                <li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors" href="#">Privacy Policy</a></li>
+                <li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors" href="#">Terms of Service</a></li>
+                <li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors" href="#">Cookie Policy</a></li>
+                <li><a class="text-on-primary-container opacity-80 hover:opacity-100 hover:text-tertiary-fixed transition-colors" href="#">Sitemap</a></li>
+            </ul>
+        </div>
+    </div>
+    <div class="border-t border-on-primary/10 py-8 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto flex flex-col md:flex-row justify-between items-center gap-4 text-center">
+        <p class="font-body-md text-body-md text-on-primary-container opacity-60">
+            © 2024 O'Sullivan &amp; Partners Solicitors. Regulated by the Law Society of Ireland.
+        </p>
+        <div class="flex gap-2 items-center text-on-primary-container opacity-60 font-body-md text-body-md">
+            <span class="material-symbols-outlined text-sm" data-icon="gavel">gavel</span>
+            <span>Licensed in Ireland</span>
+        </div>
+    </div>
+</footer>
+</body></html>
